@@ -1,4 +1,4 @@
-### Simone, a young bakery manager
+### [Simone, a young bakery manager](https://github.com/CSCI-40500-77100-Spring-2021/project-4/wiki/Persona-for-a-bakery-manager,-Emily.)
 
 **Simone, a 31 year old bakery owner** with a degree in business administration has taken over the management role of her parents bakery business in the Lower East Side of New York City. Her grandparents emigrated from the south of France in the late 1950's to New York, where the eventually opened up a bakery in the Lower East Side. Back then, as her grandmother never fails to recall, things were much simpler; they just baked good bread, and locals came by with their children, and bought a loaf or two, and sometimes as a gesture of thanks, her grandparents would add an additional loaf or any special baked goods for the family, or the children. 
 
