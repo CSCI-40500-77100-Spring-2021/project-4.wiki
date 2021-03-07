@@ -1,1 +1,0 @@
-### [Persona 3](https://github.com/CSCI-40500-77100-Spring-2021/project-4/wiki/Persona-for-a-...-(3rd-persona))
