@@ -15,6 +15,13 @@ Jason is particularly interested in the Serve app because it allows him to focus
 > > 2. As a student, I want to eat healthier food, but fresh produce, and food are often expensive, especially in NYC.
 > > 3. As a student, I want to be able eat, even when I'm broke.
 
-**2. Scenario 2 (by ...):**
+**2. Scenario 2 (by Ricky):**
+
+> Jason often gets busy doing coding assignments. Sometimes he finds going outside to pick up his food time consuming. Because of this, he uses the Serve app to make food purchases. As much as he wants to avoid spending money, he sometimes pays for delivery.
+
+> > #### User Stories
+> > 1. As someone who is busy, I would like to purchase from restaurants that offer delivery.
+> > 2. As someone who is busy and under a budget, I want to be able to see which restaurants offer free delivery.
+> > 3. As someone under a budget, I would like to avoid paying tips.
 
 **3. Scenario 3 (by ...):**
