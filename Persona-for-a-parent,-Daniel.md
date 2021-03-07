@@ -1,4 +1,4 @@
-### [Daniel, a father of triplets](https://github.com/CSCI-40500-77100-Spring-2021/project-4/wiki/Persona-for-a-parent,-Daniel)
+### [Daniel, a father of triplets.](https://github.com/CSCI-40500-77100-Spring-2021/project-4/wiki/Persona-for-a-parent,-Daniel)
 
 **Daniel, a 33 year old, is a father of 3 triplet girls.** He used to work part-time at a toy factory when he was 26, but the news of his wife Jessica being pregnant with 3 children brought him by surprise, which prompted him to work full time. He was unfortunately laid off due to the pandemic and remained unemployed for 4 months, but recently obtained a full time job as a construction worker in Tribeca. The couple currently live in a small apartment in the Bronx. Daniel’s goal is to either purchase a house, or to find a bigger apartment. In order to achieve his goal, he plans on saving money. During his time laid off, he had to use most of the money he had saved up. But now, he plans on saving up once again. This is where the Serve app comes in.
 
@@ -6,14 +6,14 @@ While planning a budget plan, Daniel realized that he spends too much money on l
 
 ### Scenarios
 
-**1. Scenario 1 (by ...):**
+**1. Scenario 1 (by Ricky):**
 
-> 
+> Daniel is under a budget, so he dislikes to do any unnecessary spending. He usually picks up his food, since he does not want to spend money on delivery. For this reason, he prefers nearby locations. Restaurants are often full at lunchtime, and he worries if the food he plans to buy is sold out or has to wait a long amount of time for the food to be made. 
 
 > > #### User Stories
-> > 1. 
-> > 2. 
-> > 3. 
+> > 1. As someone with a budget, I would like to see businesses that serve meals on a certain price range.
+> > 2. As someone with a budget, I would like to see the closest locations at the top of the locations available.
+> > 3. As someone with a budget, I would like to reserve meals before they are sold out.
 
 **2. Scenario 2 (by ...):**
 
