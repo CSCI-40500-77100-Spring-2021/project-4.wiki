@@ -18,6 +18,12 @@ Simone is particularly interested in the Serve app because just as her parents, 
 > > 2. As a bakery manager, I need a way to transfer already listed items on platforms such as UberEats to our online donation platform to avoid spending unnecessary time during work hours to re-list already listed items.
 > > 3. As a customer, I'd like a way to be notified when my favourite bakery is giving away stuff so I can go about my day as usual, but still have time to grab, and enjoy more of their baking.
 
-2. **Scenario 2 (by ...):**
+2. **Scenario 2 (by Ricky):**
+> Simone has realized that by partnering with Serve, she is also promoting her business. In order to make the business attractive for newcomers, she plans on showcasing the bakery in the app with pictures. She hopes that her partnership with Serve would make its current users that come for leftovers eventually come to purchase food at regular price.
+
+> > #### User Stories
+> > 1. As a bakery manager, I would like to promote my business.
+> > 2. As a bakery manager, I would like to add descriptions of my business.
+> > 3. As a bakery manager, I would like to add pictures that displays my business.
 
 3. **Scenario 3 (by ...):**
