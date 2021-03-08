@@ -15,6 +15,13 @@ While planning a budget plan, Daniel realized that he spends too much money on l
 > > 2. As someone with a budget, I would like to see the closest locations at the top of the locations available.
 > > 3. As someone with a budget, I would like to reserve meals before they are sold out.
 
-**2. Scenario 2 (by ...):**
+**2. Scenario 2 (by William):**
+
+> While Daniel is at work, his wife and children also have access to the app, which they can also use to find nearby locations such as grocery shops, and local fresh produce markets giving away food stuffs. As a mother of 3, Jessica wouldn't have time browsing the platform looking for nearby locations, hence, the sms notification system which alerts users when there are nearby locations giving out food is perfectly suits her busy daily life. Also, Jessica can put in a request for additional food stuffs to whatever locations are nearby, indicating that she has 3 children, which will allow the business to allot her more items than they would a single person.
+
+> > ### User Stories
+> > 1. As a mother of 3, I would like to focus my time and attention on my children, but still be aware of when I can get free food/food stuffs, to keep them fed.
+> > 2. As a mother, I would like to make sure there is enough food for my children.
+> > 3. As a mother, I can save more money for things such as health care, and baby necessities, by saving more on food.
 
 **3. Scenario 3 (by ...):**
