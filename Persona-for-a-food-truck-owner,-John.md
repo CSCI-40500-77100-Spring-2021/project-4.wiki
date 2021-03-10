@@ -23,10 +23,10 @@ John dislikes wasting any food as he came from a lower class family growing up, 
 > > 2. As a business owner, I would like to notify frequent customers whenever the shop is closed.
 > > 3. As a business owner, I would like to notify frequent customers whenever there is an hour change.
 
-**3. Scenario 3 (by ...):**
+**3. Scenario 3 (by William):**
 
-> 
+> A core part of John's business is the simplicity of the transaction between him and a customer. Thus, he would like to have a similarly simple dynamic with customers when giving out his surplus fresh produce. John is particularly interested in the Serve app because he is able to decide before hand how much produce is given per individual customer, and the qr code verification system allows him to know exactly how many customers have place requests, and also to verify each customer when they arrive to collect their food/produce.
 > > #### User Stories
-> > 1. 
-> > 2. 
-> > 3. 
+> > 1. As a food truck owner, I would like the transaction between myself and the customer to be as simple as it would be in person.
+> > 2. As a food truck owner, I would like a system that keeps track of what customers have made an order, thus verifying them is as easy as scanning a qr code, making my life easier.
+> > 3. As a food truck owner, I would like to make as less contact as possible with customers.
