@@ -24,4 +24,11 @@ Jason is particularly interested in the Serve app because it allows him to focus
 > > 2. As someone who is busy and under a budget, I want to be able to see which restaurants offer free delivery.
 > > 3. As someone under a budget, I would like to avoid paying tips.
 
-**3. Scenario 3 (by ...):**
+**3. Scenario 3 (by Amir):**
+
+> Jason might see something he wants to eat later but with his busy schedule, he wants to schedule his order to be ready later in the day. As someone on a tight budget, he will want to know how much he has spent on each order and perhaps how much he has spent on the app n a certain period (weekly, monthly, etcetera).
+
+> > #### User Stories
+> > 1. As a person who is busy, I would like to be able to order food for later.
+> > 2. As a person who is busy, I would like to be be notified and reminded about my orders.
+> > 3. As a person who is low on funds, I would like to see how much I have spent on the app in detail.
