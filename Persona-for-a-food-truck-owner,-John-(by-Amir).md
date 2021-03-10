@@ -6,13 +6,14 @@ John dislikes wasting any food as he came from a lower class family growing up, 
 
 ### Scenarios
 
-**1. Scenario 1 (by ...):**
+**1. Scenario 1 (by Amir):**
 
-> 
+> John will not always have a food surplus to give as he will be limiting his supply of ingredients due to having less customers. If he has a low surplus, he will need to limit the amount of food surplus he gives to each user.
+
 > > #### User Stories
-> > 1. 
-> > 2. 
-> > 3. 
+> > 1. As a business owner, I would like to notify users if I have limited food surplus.
+> > 2. As a business owner, I want to set a limit on each order of surplus.
+> > 3. As a vendor, I want to make sure the same customer cannot order too many times.
 
 **2. Scenario 2 (by Ricky):**
 
