@@ -1,4 +1,4 @@
-### [Simone, a young bakery manager](https://github.com/CSCI-40500-77100-Spring-2021/project-4/wiki/Persona-for-a-bakery-manager,-Emily.)
+### [Simone, a young bakery manager](https://github.com/CSCI-40500-77100-Spring-2021/project-4/wiki/Persona-for-a-bakery-manager,-Simone.-%28by-William%29.)
 
 **Simone, a 31 year old bakery owner** with a degree in business administration has taken over the management role of her parents bakery business in the Lower East Side of New York City. Her grandparents emigrated from the south of France in the late 1950's to New York, where the eventually opened up a bakery in the Lower East Side. Back then, as her grandmother never fails to recall, things were much simpler; they just baked good bread, and locals came by with their children, and bought a loaf or two, and sometimes as a gesture of thanks, her grandparents would add an additional loaf or any special baked goods for the family, or the children. 
 
@@ -26,4 +26,10 @@ Simone is particularly interested in the Serve app because just as her parents, 
 > > 2. As a bakery manager, I would like to add descriptions of my business.
 > > 3. As a bakery manager, I would like to add pictures that displays my business.
 
-3. **Scenario 3 (by ...):**
+3. **Scenario 3 (by Amir):**
+> As Simone wants to give back to her community, she will want to provide discounts on her surplus products and let customers know that there are discounts in effect for her products. She will also want to let her customers know if she is out of a certain extra product.
+
+> > #### User Stories
+> > 1. As a person who wants to give back to the community, I would like to place discounts on my products.
+> > 2. As a business owner, I would like to promote any discounts my business is having.
+> > 3. As a business owner, I would like to change the availability of my products during the day.
