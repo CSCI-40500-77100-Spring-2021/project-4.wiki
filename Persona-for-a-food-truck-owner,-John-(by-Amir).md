@@ -1,4 +1,4 @@
-### [John, a veteran food truck vendor](https://github.com/CSCI-40500-77100-Spring-2021/project-4/wiki/Persona-for-a-food-truck-owner,-John)
+### [John, a veteran food truck vendor](https://github.com/CSCI-40500-77100-Spring-2021/project-4/wiki/Persona-for-a-food-truck-owner,-John-(by-Amir))
 
 **John is a 53-year-old food truck vendor** who has been in business for twenty years. He sells freshly made cheesesteaks and hot dogs from his food truck, and owns and operates his business alone. John is an experienced chef and has graduated college with a business degree. He worked as a cook in his father's deli after graduating before he decided to create his own business. John's creative dishes have made him very popular in his neighborhood, and before the pandemic, he was always running out of ingredients. After the pandemic hit, however, less people have been going outside and so he has had less customers. Since he only uses the freshest ingredients, he has a lot of surplus ingredients left over everyday.
 
