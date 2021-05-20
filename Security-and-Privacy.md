@@ -1,0 +1,2 @@
+## Security / Privacy
+A [Terms and Conditions](https://github.com/CSCI-40500-77100-Spring-2021/project-4/blob/master/TermsConditions.html) document has been added to our site. This document was generated with [Termly](https://termly.io/).
